@@ -1,2 +1,2 @@
-# Ejerecicios-2026-CISNEROS
+# REPOSITORIO2026-SABINOCISNEROS
 Lenguajes Electronicos 2026
